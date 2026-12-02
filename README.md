@@ -31,14 +31,12 @@ The platform was developed as a university team project using frontend and backe
 ## 🛠️ Technologies Used
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql" />
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
 - HTML5
 - CSS3
 - JavaScript
-- PHP
-- SQL / Database
 
 ##  My  Contributions
 
