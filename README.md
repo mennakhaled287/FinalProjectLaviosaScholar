@@ -19,6 +19,10 @@
 
 The platform was developed as a university team project using frontend and backend web technologies.
 
+##  Project Preview
+
+![LeviosaScholar Homepage](screenshots/homepage.png)
+
 ## Features
 
 -  Interactive registration and application forms
