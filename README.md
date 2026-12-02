@@ -40,9 +40,9 @@ The platform was developed as a university team project using frontend and backe
 
 ##  My  Contributions
 
-**Role: Team Leader & Frontend Developer**
+**Role:  Frontend Developer**
 
-As the team leader of a three-member team, I contributed to the development of the platform and coordinated the team's work.
+ I contributed to the development of the platform and coordinated the team's work.
 
 My contributions included:
 
