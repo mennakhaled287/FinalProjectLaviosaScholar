@@ -21,7 +21,9 @@ The platform was developed as a university team project using frontend and backe
 
 ##  Project Preview
 
-![LeviosaScholar Homepage](screenshots/homepage.png)
+<p align="center">
+  <img src="homepage.png" alt="LeviosaScholar Homepage" width="90%">
+</p>
 
 ## Features
 
